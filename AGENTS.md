@@ -30,8 +30,8 @@ melhoria óbvia ou um efeito colateral natural do que está sendo pedido:**
   backend real, nem mesmo de teste.
 - Qualquer arquivo em `public/docs/acordos/` além de regenerá-los via
   `scripts/gerar_acordos.py` com conteúdo sintético — nunca substituir por documento real.
-- Nunca adicionar nome de operadora real (Claro, Embratel, Vivo, TIM, Algar, Oi,
-  Telefônica ou qualquer outra) a qualquer arquivo deste repositório, em código, dado,
+- Nunca adicionar nome de operadora de telecomunicações real — brasileira ou
+  internacional — a qualquer arquivo deste repositório, em código, dado,
   comentário ou commit message. Os nomes fictícios já em uso (Boreal, Meridiana, Austral,
   Zênite, Planalto, Hiperescala Alfa, CDN Beta, Streaming Gama) são os únicos permitidos.
 - Nunca integrar este repositório a qualquer sistema externo, API paga sem aprovação
@@ -92,7 +92,7 @@ pesquisar nem avaliar outro modelo — esta escolha já está feita. Se houver u
 técnico forte para divergir, documentar no PR e aguardar aprovação do mentor antes de
 trocar, não trocar primeiro.
 
-**Vetor store — decisão fechada (ver também a proposta §4.6, decisão "4A"):**
+**Vetor store — decisão fechada (ver também a proposta §4.1/§6.4):**
 PostgreSQL com extensão `pgvector`, rodando **localmente** (ex.: `docker run` com uma
 imagem Postgres+pgvector, como `pgvector/pgvector:pg16`) — ambiente de desenvolvimento,
 não infraestrutura de produção (sem dimensionamento, alta disponibilidade, multi-tenant

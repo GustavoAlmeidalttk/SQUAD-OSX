@@ -8,7 +8,9 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "check:guardrails": "node scripts/checar_guardrails.mjs"
+    "check:guardrails": "node scripts/checar_guardrails.mjs",
+    "test": "node --test",
+    "ingerir:corpus": "node scripts/ingerir_corpus.mjs"
   },
   "dependencies": {
     "d3": "^7.9.0",

@@ -9,7 +9,13 @@
 /* Não use nomes de empresas reais ao expandir este corpus.             */
 /* ------------------------------------------------------------------ */
 
-export const MOCK_CORPUS = [
+import { ingerirCorpus, formatarRejeitado } from "./ingestaoCorpus.js";
+
+  import { DOCS_AMPLIACAO_G1 } from "./corpusAmpliacaoG1.js";
+
+// Corpus bruto: tudo o que está escrito abaixo. Só o que passar na validação
+// do esquema (corpusSchema.js, ver docs/esquema-corpus.md) vira MOCK_CORPUS.
+const CORPUS_BRUTO = [
   /* ---------------- acordo_interconexao — voz (PPI) ---------------- */
   {
     id: "doc-001",
@@ -199,6 +205,10 @@ export const MOCK_CORPUS = [
     vigencia: { inicio: "2018-01-01", fim: null, status: "vigente" },
     texto: "Subprocesso eTOM Partners responsável pela liquidação financeira e conformidade regulatória/contratual da relação com parceiros — verificação de SLA contratado, aplicabilidade de normas Anatel e apuração de valores devidos. No ITXView, corresponde a perguntas sobre conformidade de SLA e obrigações regulatórias.",
   },
+
+  // Ampliação sintética G1 (SCRUM-24): doc-024 em diante, ver corpusAmpliacaoG1.js
+  ...DOCS_AMPLIACAO_G1,
+
 ].map((d) =>
   // acordos de interconexão foram exteriorizados como documentos reais em
   // public/docs/acordos/ (gerados a partir do texto/sla acima, .docx
@@ -213,4 +223,17 @@ export const MOCK_CORPUS = [
         pdfUrl: `${import.meta.env.BASE_URL}docs/acordos/${d.id}.pdf`,
       }
     : d
+    
 );
+
+/* INGESTÃO — valida cada registro contra o esquema (SCRUM-23).
+   Registro inválido é rejeitado com mensagem explícita e NÃO entra no
+   corpus; os demais seguem normalmente. Sem data de referência: só a
+   estrutura é validada aqui (a coerência status × datas é checada em
+   npm run check:guardrails). */
+const { aceitos, rejeitados } = ingerirCorpus(CORPUS_BRUTO);
+
+rejeitados.forEach((r) => console.error(`[corpus] ${formatarRejeitado(r)}`));
+
+export const MOCK_CORPUS = aceitos;
+export const CORPUS_REJEITADOS = rejeitados;

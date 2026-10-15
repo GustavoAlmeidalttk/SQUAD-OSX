@@ -174,6 +174,22 @@ try {
     console.log("  PASSA: nunca retorna revogado, respeita corporaAlvo, só retorna documentos do corpus.");
   }
 
+    // Esquema do corpus (SCRUM-23): nenhum documento pode ter sido rejeitado na
+    // ingestão, e o status de vigência de cada um precisa bater com as datas na
+    // data de referência do mock (HOJE em mockAgent.js).
+  console.log("\n== Esquema do corpus ==");
+  const { CORPUS_REJEITADOS } = await server.ssrLoadModule("/src/data/mockCorpus.js");
+  const { ingerirCorpus, formatarRejeitado } = await server.ssrLoadModule("/src/data/ingestaoCorpus.js");
+  const { _HOJE_REFERENCIA } = await server.ssrLoadModule("/src/agent/mockAgent.js");
+  const revalidacao = ingerirCorpus(MOCK_CORPUS, { hoje: _HOJE_REFERENCIA });
+  const rejeitadosEsquema = [...CORPUS_REJEITADOS, ...revalidacao.rejeitados];
+  if (rejeitadosEsquema.length) {
+    rejeitadosEsquema.forEach((r) => console.log(`  FALHA: ${formatarRejeitado(r)}`));
+    regressoes.push("esquema");
+  } else {
+    console.log(`  PASSA: ${revalidacao.aceitos.length} documentos válidos (esquema + coerência de vigência em ${_HOJE_REFERENCIA}).`);
+  }
+
   console.log("\n== Resumo ==");
   console.log(`  Regressões: ${regressoes.length ? regressoes.join(", ") : "nenhuma"}`);
   console.log(`  Metas G2 ainda pendentes: ${metasPendentes.length ? metasPendentes.join(", ") : "nenhuma"}`);

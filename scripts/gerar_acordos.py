@@ -72,6 +72,38 @@ ACORDOS = [
          partner="Peer ISP Regional A", inicio="2025-06-01", status="vigente",
          sla={"Disponibilidade mínima": "99,0%", "Latência-alvo": "20ms"},
          texto="Acordo de peering settlement-free regional, viabilizando troca direta de tráfego para prefixos concentrados na região Sudeste sem passar por trânsito pago. Latência-alvo de 20ms. Cláusula de reciprocidade: ambas as partes podem anunciar rotas mais específicas para prefixos próprios sem necessidade de novo acordo, desde que dentro do escopo geográfico já definido em anexo técnico."),
+    dict(id="doc-024", titulo="Acordo de Interconexão de Voz — PPI-05 · Zéfiro (versão 2019, revogado)",
+         partner="PPI-05 · Zéfiro", inicio="2019-03-01", fim="2024-02-29", status="revogada",
+         sla={"Ocupação Erlang máxima": "75%", "Disponibilidade mínima": "98,5%"},
+         texto="Acordo de interconexão de voz via PPI-05 com a Zéfiro, firmado em 2019 e encerrado em 29/02/2024, quando foi substituído integralmente pela versão 2024 do mesmo acordo. Limite operacional de 75% de ocupação Erlang e disponibilidade mínima de 98,5%, parâmetros mais brandos que os da versão vigente. Previa roteamento alternativo apenas mediante autorização prévia da Zéfiro, sem prazo máximo de resposta. Os parâmetros desta versão não se aplicam a nenhum período posterior a 29/02/2024 e não devem ser citados como o SLA atual da Zéfiro."),
+    dict(id="doc-025", titulo="Acordo de Interconexão de Voz — PPI-05 · Zéfiro (versão 2024)",
+         partner="PPI-05 · Zéfiro", inicio="2024-03-01", status="vigente",
+         sla={"Ocupação Erlang máxima": "85%", "Disponibilidade mínima": "99,5%", "Janela de medição": "1 hora"},
+         texto="Acordo de interconexão de voz via PPI-05 com a Zéfiro, em vigor desde 01/03/2024, que substitui a versão de 2019. Limite operacional de 85% de ocupação Erlang, medido em janelas de 1 hora, e disponibilidade mínima de 99,5% mensal. Cláusula de roteamento alternativo: em caso de sobrecarga, a Zéfiro deve responder a pedidos de desvio em até 4h, e o ISP pode desviar até 20% do tráfego do PPI-05 para outro PPI sem aprovação prévia. Cláusula de revisão: os limites de Erlang são reavaliados a cada 12 meses com base no histórico de ocupação de hora cheia."),
+    dict(id="doc-030", titulo="Acordo de Interconexão de Voz — PPI-06 · Altamar (a vigorar)",
+         partner="PPI-06 · Altamar", inicio="2027-02-01", status="futura",
+         sla={"Ocupação Erlang máxima": "88%", "Disponibilidade mínima": "99,5%"},
+         texto="Acordo de interconexão de voz via PPI-06 com a Altamar, já assinado mas com vigência apenas a partir de 01/02/2027, após a homologação técnica do novo ponto de interconexão. Limite operacional de 88% de ocupação Erlang e disponibilidade mínima de 99,5%. Cláusula de ativação: a capacidade inicial é de 120 Erlangs por rota de DDD, ampliada em etapas trimestrais mediante teste de carga. Antes de 01/02/2027 não há obrigação contratual entre as partes via PPI-06, e o acordo não pode ser citado como vigente."),
+    dict(id="doc-026", titulo="Acordo de Trânsito IP — Upstream Vértice",
+         partner="Upstream Vértice", inicio="2025-02-01", status="vigente",
+         sla={"Disponibilidade mínima": "99,95%", "Latência máxima (nacional)": "20ms", "Latência máxima (internacional)": "140ms", "Capacidade contratada": "20 Gbps", "Crédito máximo sobre a fatura mensal": "30%"},
+         texto="Contrato de trânsito IP full-route com a Vértice, capacidade contratada de 20 Gbps e disponibilidade mínima de 99,95%. O SLA de latência é definido por destino: máximo de 20ms para destinos nacionais e de 140ms para destinos internacionais, medidos a cada 5 minutos. Cobrança por percentil 95 de utilização em janela mensal. Cláusula de crédito: descumprimento de disponibilidade ou de latência gera crédito proporcional na fatura, limitado a 30% do valor mensal. Cláusula de contingência: em caso de falha de um dos dois enlaces, a Vértice mantém o tráfego no enlace restante sem cobrança de excedente por até 72h."),
+    dict(id="doc-027", titulo="Acordo de Trânsito IP — Upstream Cobalto Internacional",
+         partner="Upstream Cobalto Internacional", inicio="2025-11-11", fim="2026-11-10", status="vigente",
+         sla={"Disponibilidade mínima": "99,9%", "Latência máxima (internacional)": "120ms", "Capacidade contratada": "10 Gbps"},
+         texto="Contrato de trânsito IP com a Cobalto Internacional, voltado a destinos no exterior, capacidade contratada de 10 Gbps e latência máxima de 120ms para destinos internacionais. Vigência de 12 meses, de 11/11/2025 a 10/11/2026, sem renovação automática: a renovação exige manifestação formal do ISP até 30 dias antes do término. Disponibilidade mínima de 99,9%. Cláusula de encerramento: após 10/11/2026 o tráfego deixa de ter cobertura contratual com a Cobalto Internacional, devendo ser migrado para outro upstream ou renegociado."),
+    dict(id="doc-028", titulo="Acordo de Peering — AS65000 × Peer CDN Delta",
+         partner="Peer CDN Delta", inicio="2024-09-01", status="vigente",
+         sla={"Disponibilidade mínima": "99,9%", "Latência-alvo": "8ms", "Utilização máxima da interface": "70%"},
+         texto="Acordo de peering settlement-free com a CDN Delta, com interconexão em dois pontos de troca de tráfego para redundância. Disponibilidade mínima de 99,9% e latência-alvo de 8ms para tráfego de cache. Cláusula de utilização: quando a utilização de qualquer interface ultrapassar 70% por mais de 24h, as partes devem abrir um plano de ampliação em até 10 dias úteis. Cláusula de limite de prefixos: a CDN Delta pode anunciar até 500 prefixos IPv4 e 100 IPv6 pela sessão; anúncios acima do limite são descartados e notificados ao responsável técnico da outra parte."),
+    dict(id="doc-029", titulo="Acordo de Peering — AS65000 × Peer ISP Regional B (versão 2021, revogado)",
+         partner="Peer ISP Regional B", inicio="2021-01-15", fim="2026-06-30", status="revogada",
+         sla={"Disponibilidade mínima": "98,5%", "Latência-alvo": "30ms"},
+         texto="Acordo de peering regional com a ISP Regional B, firmado em 2021 e encerrado em 30/06/2026, quando foi substituído pela versão 2026. Disponibilidade mínima de 98,5% e latência-alvo de 30ms. Escopo limitado a prefixos da região Nordeste e sem cláusula de reciprocidade de anúncios mais específicos. Esta versão não vale para nenhum período posterior a 30/06/2026 e não deve ser citada como o acordo atual com a ISP Regional B."),
+    dict(id="doc-031", titulo="Acordo de Peering — AS65000 × Peer ISP Regional B (versão 2026)",
+         partner="Peer ISP Regional B", inicio="2026-07-01", status="vigente",
+         sla={"Disponibilidade mínima": "99,5%", "Latência-alvo": "18ms"},
+         texto="Acordo de peering regional com a ISP Regional B, em vigor desde 01/07/2026, que substitui a versão de 2021. Disponibilidade mínima de 99,5% e latência-alvo de 18ms. Escopo ampliado para as regiões Nordeste e Sudeste, com proporcionalidade de tráfego dentro do ratio 3:1. Cláusula de reciprocidade: cada parte pode anunciar rotas mais específicas dentro do escopo geográfico do anexo técnico. Cláusula de revisão semestral dos parâmetros de latência com base nas medições do período."),
 ]
 
 
@@ -85,7 +117,10 @@ def gerar_docx(acordo):
 
     meta = doc.add_paragraph()
     meta.add_run(f"Parte: {acordo['partner']}\n")
-    meta.add_run(f"Vigência: {acordo['status']} · desde {acordo['inicio']}\n")
+    vigencia = f"Vigência: {acordo['status']} · desde {acordo['inicio']}"
+    if acordo.get("fim"):
+        vigencia += f" · até {acordo['fim']}"
+    meta.add_run(vigencia + "\n")
     meta.paragraph_format.space_after = Pt(6)
 
     doc.add_heading("Condições de SLA", level=2)

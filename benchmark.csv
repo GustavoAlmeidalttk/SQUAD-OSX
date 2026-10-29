@@ -1,0 +1,4 @@
+﻿ordem,id,fase,wall_s,total_s,ttft_estimado_s,retrieval_s,embed_query_s,embed_load_s,llm_ttft_s,llm_load_s,llm_prompt_tokens,llm_prompt_eval_s,llm_output_tokens,llm_eval_s,llm_gen_tok_s,llm_prompt_tok_s,prompt_chars,chunks_used,erro
+1,1,quente,100.816,100.778,81.52,1.304,1.304,0.004,80.216,0.002,1702,67.307,79,19.259,4.1,25.29,3924,5,
+2,2,quente,14.223,14.195,1.099,0.418,0.418,0.001,0.681,0.002,1665,0.454,55,13.098,4.2,3664.88,3875,5,
+3,4,quente,101.075,101.053,86.92,0.897,0.897,0.002,86.023,0.002,1666,0.252,59,14.133,4.17,6609.38,3897,5,

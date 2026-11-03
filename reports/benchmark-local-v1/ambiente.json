@@ -1,0 +1,114 @@
+{
+  "captured_at": "2026-11-03T00:30:06.339-03:00",
+  "baseline_git_commit": "48e92333f78a39593bad1ee7b8c535c6c2fd0b14",
+  "branch": "feat/benchmark-local-v1",
+  "operating_system": "Windows-10-10.0.19045-SP0",
+  "machine_architecture": "AMD64",
+  "python_version": "3.14.7",
+  "node_version": "v24.11.0",
+  "npm_version": "11.6.1",
+  "fastapi_version": "0.162.0",
+  "ollama_python_client_version": "0.6.3",
+  "httpx_version": "0.28.1",
+  "numpy_version": "2.5.4",
+  "pymupdf_version": "2.1",
+  "psutil_version": "7.2.2",
+  "ollama_version": "ollama version is 0.40.13",
+  "ollama_host": "http://127.0.0.1:11434",
+  "llm_model": "qwen2.5:3b",
+  "embedding_model": "bge-m3",
+  "model_details": {
+    "llm": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M"
+    },
+    "embedding": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "bert",
+      "families": [
+        "bert"
+      ],
+      "parameter_size": "566.70M",
+      "quantization_level": "F16"
+    }
+  },
+  "model_state_before_benchmark": [],
+  "cpu": {
+    "logical_processors": 6,
+    "physical_cores": 6,
+    "model_string": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+  },
+  "memory": {
+    "total_bytes": 17116999680,
+    "available_bytes_at_start_bytes": 3731169280
+  },
+  "gpu": {
+    "status": "not independently enumerated; Ollama ps PROCESSOR field is recorded per snapshot"
+  },
+  "pdf": {
+    "path": "backend/documents/flowdesk.pdf",
+    "pages": 18,
+    "sha256": "c2f0be10bd8a92a3279d714fbd4798fbe43910131a64673830d510b807f23117"
+  },
+  "pipeline_parameters_read_from_source": {
+    "temperature": 0.1,
+    "num_ctx": 4096.0,
+    "num_predict": 512.0,
+    "top_k": 5.0,
+    "min_score": 0.35,
+    "embedding_batch_size": 32.0
+  },
+  "generation_options_note": "Values are parsed from backend/ai.py; no RAG/model parameters were changed by this benchmark.",
+  "api_url": "http://127.0.0.1:8000",
+  "health_at_start": {
+    "api_available": true,
+    "ollama_available": true,
+    "models": {
+      "llm": {
+        "name": "qwen2.5:3b",
+        "installed": true
+      },
+      "embedding": {
+        "name": "bge-m3",
+        "installed": true
+      }
+    },
+    "rag_index_ready": true
+  },
+  "timeout_per_question_s": 300.0,
+  "repetitions": 3,
+  "requested_warmups": 1,
+  "ollama_ps_error_before_cold": null,
+  "model_state_after_benchmark": [
+    "qwen2.5:3b",
+    "bge-m3:latest"
+  ],
+  "resource_samples_summary": {
+    "sample_interval_s": 1.0,
+    "system_cpu_percent_mean": 35.00204081632653,
+    "system_cpu_percent_max": 78.6,
+    "system_cpu_percent_min": 0.0,
+    "ram_available_bytes_mean": 827938657.1755102,
+    "ram_available_bytes_max": 3700031488,
+    "ram_available_bytes_min": 282058752,
+    "ram_used_percent_mean": 95.16367346938776,
+    "ram_used_percent_max": 98.4,
+    "ram_used_percent_min": 78.4,
+    "ollama_process_rss_bytes_mean": 65971078.79183673,
+    "ollama_process_rss_bytes_max": 66461696,
+    "ollama_process_rss_bytes_min": 65486848
+  },
+  "frontend_packages": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "vite": "8.1.5",
+    "@vitejs/plugin-react": "6.0.3"
+  }
+}

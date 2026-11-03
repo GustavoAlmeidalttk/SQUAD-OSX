@@ -1,0 +1,1732 @@
+{
+  "samples": [
+    {
+      "at": "2026-11-03T00:30:07.081-03:00",
+      "system_cpu_percent": 0.0,
+      "ram_available_bytes": 3700031488,
+      "ram_used_percent": 78.4,
+      "ollama_process_rss_bytes": 65998848
+    },
+    {
+      "at": "2026-11-03T00:30:08.468-03:00",
+      "system_cpu_percent": 49.2,
+      "ram_available_bytes": 3556581376,
+      "ram_used_percent": 79.2,
+      "ollama_process_rss_bytes": 66457600
+    },
+    {
+      "at": "2026-11-03T00:30:09.796-03:00",
+      "system_cpu_percent": 30.9,
+      "ram_available_bytes": 3235561472,
+      "ram_used_percent": 81.1,
+      "ollama_process_rss_bytes": 66461696
+    },
+    {
+      "at": "2026-11-03T00:30:11.122-03:00",
+      "system_cpu_percent": 27.8,
+      "ram_available_bytes": 3374112768,
+      "ram_used_percent": 80.3,
+      "ollama_process_rss_bytes": 66461696
+    },
+    {
+      "at": "2026-11-03T00:30:12.456-03:00",
+      "system_cpu_percent": 38.9,
+      "ram_available_bytes": 3160768512,
+      "ram_used_percent": 81.5,
+      "ollama_process_rss_bytes": 66461696
+    },
+    {
+      "at": "2026-11-03T00:30:13.879-03:00",
+      "system_cpu_percent": 38.6,
+      "ram_available_bytes": 3214053376,
+      "ram_used_percent": 81.2,
+      "ollama_process_rss_bytes": 66129920
+    },
+    {
+      "at": "2026-11-03T00:30:15.313-03:00",
+      "system_cpu_percent": 44.0,
+      "ram_available_bytes": 3112898560,
+      "ram_used_percent": 81.8,
+      "ollama_process_rss_bytes": 66129920
+    },
+    {
+      "at": "2026-11-03T00:30:16.688-03:00",
+      "system_cpu_percent": 39.4,
+      "ram_available_bytes": 2907766784,
+      "ram_used_percent": 83.0,
+      "ollama_process_rss_bytes": 66129920
+    },
+    {
+      "at": "2026-11-03T00:30:18.202-03:00",
+      "system_cpu_percent": 41.3,
+      "ram_available_bytes": 2822393856,
+      "ram_used_percent": 83.5,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:19.538-03:00",
+      "system_cpu_percent": 45.9,
+      "ram_available_bytes": 2583822336,
+      "ram_used_percent": 84.9,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:20.879-03:00",
+      "system_cpu_percent": 33.8,
+      "ram_available_bytes": 2186170368,
+      "ram_used_percent": 87.2,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:22.215-03:00",
+      "system_cpu_percent": 45.2,
+      "ram_available_bytes": 2051858432,
+      "ram_used_percent": 88.0,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:23.559-03:00",
+      "system_cpu_percent": 45.0,
+      "ram_available_bytes": 1862471680,
+      "ram_used_percent": 89.1,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:24.889-03:00",
+      "system_cpu_percent": 46.7,
+      "ram_available_bytes": 1595547648,
+      "ram_used_percent": 90.7,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:26.237-03:00",
+      "system_cpu_percent": 48.1,
+      "ram_available_bytes": 1388204032,
+      "ram_used_percent": 91.9,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:27.581-03:00",
+      "system_cpu_percent": 50.7,
+      "ram_available_bytes": 1268314112,
+      "ram_used_percent": 92.6,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:28.929-03:00",
+      "system_cpu_percent": 55.3,
+      "ram_available_bytes": 1122750464,
+      "ram_used_percent": 93.4,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:30.273-03:00",
+      "system_cpu_percent": 48.3,
+      "ram_available_bytes": 1720754176,
+      "ram_used_percent": 89.9,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:31.642-03:00",
+      "system_cpu_percent": 31.1,
+      "ram_available_bytes": 1560309760,
+      "ram_used_percent": 90.9,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:32.974-03:00",
+      "system_cpu_percent": 27.1,
+      "ram_available_bytes": 1393950720,
+      "ram_used_percent": 91.9,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:34.296-03:00",
+      "system_cpu_percent": 22.9,
+      "ram_available_bytes": 1247539200,
+      "ram_used_percent": 92.7,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:35.645-03:00",
+      "system_cpu_percent": 18.7,
+      "ram_available_bytes": 1176739840,
+      "ram_used_percent": 93.1,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:37.095-03:00",
+      "system_cpu_percent": 41.7,
+      "ram_available_bytes": 609353728,
+      "ram_used_percent": 96.4,
+      "ollama_process_rss_bytes": 65970176
+    },
+    {
+      "at": "2026-11-03T00:30:38.575-03:00",
+      "system_cpu_percent": 41.8,
+      "ram_available_bytes": 665784320,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:39.975-03:00",
+      "system_cpu_percent": 32.8,
+      "ram_available_bytes": 682684416,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:41.336-03:00",
+      "system_cpu_percent": 32.8,
+      "ram_available_bytes": 653574144,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:42.735-03:00",
+      "system_cpu_percent": 29.1,
+      "ram_available_bytes": 660127744,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:44.091-03:00",
+      "system_cpu_percent": 38.8,
+      "ram_available_bytes": 690282496,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:45.437-03:00",
+      "system_cpu_percent": 31.0,
+      "ram_available_bytes": 644407296,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:46.770-03:00",
+      "system_cpu_percent": 33.8,
+      "ram_available_bytes": 649428992,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:30:48.123-03:00",
+      "system_cpu_percent": 42.3,
+      "ram_available_bytes": 617078784,
+      "ram_used_percent": 96.4,
+      "ollama_process_rss_bytes": 66007040
+    },
+    {
+      "at": "2026-11-03T00:30:49.521-03:00",
+      "system_cpu_percent": 41.0,
+      "ram_available_bytes": 595472384,
+      "ram_used_percent": 96.5,
+      "ollama_process_rss_bytes": 66023424
+    },
+    {
+      "at": "2026-11-03T00:30:50.907-03:00",
+      "system_cpu_percent": 40.0,
+      "ram_available_bytes": 552865792,
+      "ram_used_percent": 96.8,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:30:52.262-03:00",
+      "system_cpu_percent": 36.2,
+      "ram_available_bytes": 491532288,
+      "ram_used_percent": 97.1,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:30:53.614-03:00",
+      "system_cpu_percent": 38.0,
+      "ram_available_bytes": 441810944,
+      "ram_used_percent": 97.4,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:30:54.988-03:00",
+      "system_cpu_percent": 31.3,
+      "ram_available_bytes": 436281344,
+      "ram_used_percent": 97.5,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:30:56.366-03:00",
+      "system_cpu_percent": 38.7,
+      "ram_available_bytes": 411258880,
+      "ram_used_percent": 97.6,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:30:57.698-03:00",
+      "system_cpu_percent": 28.4,
+      "ram_available_bytes": 282058752,
+      "ram_used_percent": 98.4,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:30:59.052-03:00",
+      "system_cpu_percent": 25.3,
+      "ram_available_bytes": 487759872,
+      "ram_used_percent": 97.2,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:31:00.445-03:00",
+      "system_cpu_percent": 50.2,
+      "ram_available_bytes": 828383232,
+      "ram_used_percent": 95.2,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:01.897-03:00",
+      "system_cpu_percent": 35.7,
+      "ram_available_bytes": 784838656,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:03.327-03:00",
+      "system_cpu_percent": 29.9,
+      "ram_available_bytes": 709541888,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:04.666-03:00",
+      "system_cpu_percent": 21.0,
+      "ram_available_bytes": 708280320,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:05.994-03:00",
+      "system_cpu_percent": 14.5,
+      "ram_available_bytes": 705998848,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:07.347-03:00",
+      "system_cpu_percent": 25.2,
+      "ram_available_bytes": 687910912,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:08.669-03:00",
+      "system_cpu_percent": 12.9,
+      "ram_available_bytes": 689106944,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:10.002-03:00",
+      "system_cpu_percent": 22.4,
+      "ram_available_bytes": 789049344,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:11.323-03:00",
+      "system_cpu_percent": 14.6,
+      "ram_available_bytes": 791552000,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:12.725-03:00",
+      "system_cpu_percent": 29.1,
+      "ram_available_bytes": 776712192,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:14.059-03:00",
+      "system_cpu_percent": 19.8,
+      "ram_available_bytes": 1025241088,
+      "ram_used_percent": 94.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:15.393-03:00",
+      "system_cpu_percent": 21.2,
+      "ram_available_bytes": 1020731392,
+      "ram_used_percent": 94.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:16.709-03:00",
+      "system_cpu_percent": 17.0,
+      "ram_available_bytes": 1034174464,
+      "ram_used_percent": 94.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:18.025-03:00",
+      "system_cpu_percent": 18.6,
+      "ram_available_bytes": 1029128192,
+      "ram_used_percent": 94.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:19.448-03:00",
+      "system_cpu_percent": 28.5,
+      "ram_available_bytes": 1034907648,
+      "ram_used_percent": 94.0,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:20.821-03:00",
+      "system_cpu_percent": 35.2,
+      "ram_available_bytes": 1002987520,
+      "ram_used_percent": 94.1,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:22.175-03:00",
+      "system_cpu_percent": 22.8,
+      "ram_available_bytes": 982560768,
+      "ram_used_percent": 94.3,
+      "ollama_process_rss_bytes": 65990656
+    },
+    {
+      "at": "2026-11-03T00:31:23.505-03:00",
+      "system_cpu_percent": 17.9,
+      "ram_available_bytes": 950951936,
+      "ram_used_percent": 94.4,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:24.896-03:00",
+      "system_cpu_percent": 26.2,
+      "ram_available_bytes": 880324608,
+      "ram_used_percent": 94.9,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:26.276-03:00",
+      "system_cpu_percent": 26.8,
+      "ram_available_bytes": 915185664,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:27.624-03:00",
+      "system_cpu_percent": 17.4,
+      "ram_available_bytes": 894779392,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:28.970-03:00",
+      "system_cpu_percent": 22.8,
+      "ram_available_bytes": 885301248,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:30.326-03:00",
+      "system_cpu_percent": 25.0,
+      "ram_available_bytes": 874000384,
+      "ram_used_percent": 94.9,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:31.672-03:00",
+      "system_cpu_percent": 25.6,
+      "ram_available_bytes": 829038592,
+      "ram_used_percent": 95.2,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:32.990-03:00",
+      "system_cpu_percent": 19.9,
+      "ram_available_bytes": 832442368,
+      "ram_used_percent": 95.1,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:34.311-03:00",
+      "system_cpu_percent": 17.6,
+      "ram_available_bytes": 917508096,
+      "ram_used_percent": 94.6,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:35.655-03:00",
+      "system_cpu_percent": 17.7,
+      "ram_available_bytes": 906805248,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65994752
+    },
+    {
+      "at": "2026-11-03T00:31:37.013-03:00",
+      "system_cpu_percent": 26.2,
+      "ram_available_bytes": 866836480,
+      "ram_used_percent": 94.9,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:31:38.369-03:00",
+      "system_cpu_percent": 20.6,
+      "ram_available_bytes": 905220096,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:31:39.708-03:00",
+      "system_cpu_percent": 27.1,
+      "ram_available_bytes": 898293760,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:31:41.065-03:00",
+      "system_cpu_percent": 22.8,
+      "ram_available_bytes": 907735040,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:31:42.401-03:00",
+      "system_cpu_percent": 16.5,
+      "ram_available_bytes": 891625472,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:31:43.730-03:00",
+      "system_cpu_percent": 14.5,
+      "ram_available_bytes": 893214720,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:31:45.058-03:00",
+      "system_cpu_percent": 19.3,
+      "ram_available_bytes": 897810432,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65847296
+    },
+    {
+      "at": "2026-11-03T00:31:46.369-03:00",
+      "system_cpu_percent": 18.9,
+      "ram_available_bytes": 894402560,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 65847296
+    },
+    {
+      "at": "2026-11-03T00:31:47.729-03:00",
+      "system_cpu_percent": 24.4,
+      "ram_available_bytes": 905990144,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65847296
+    },
+    {
+      "at": "2026-11-03T00:31:49.053-03:00",
+      "system_cpu_percent": 21.6,
+      "ram_available_bytes": 909541376,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65847296
+    },
+    {
+      "at": "2026-11-03T00:31:50.363-03:00",
+      "system_cpu_percent": 19.6,
+      "ram_available_bytes": 925405184,
+      "ram_used_percent": 94.6,
+      "ollama_process_rss_bytes": 65847296
+    },
+    {
+      "at": "2026-11-03T00:31:51.675-03:00",
+      "system_cpu_percent": 22.1,
+      "ram_available_bytes": 909627392,
+      "ram_used_percent": 94.7,
+      "ollama_process_rss_bytes": 65847296
+    },
+    {
+      "at": "2026-11-03T00:31:53.033-03:00",
+      "system_cpu_percent": 32.9,
+      "ram_available_bytes": 797208576,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:31:54.382-03:00",
+      "system_cpu_percent": 19.0,
+      "ram_available_bytes": 761974784,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:31:55.719-03:00",
+      "system_cpu_percent": 21.3,
+      "ram_available_bytes": 729096192,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:31:57.079-03:00",
+      "system_cpu_percent": 23.2,
+      "ram_available_bytes": 714739712,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:31:58.394-03:00",
+      "system_cpu_percent": 28.6,
+      "ram_available_bytes": 856215552,
+      "ram_used_percent": 95.0,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:31:59.849-03:00",
+      "system_cpu_percent": 21.4,
+      "ram_available_bytes": 859373568,
+      "ram_used_percent": 95.0,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:01.162-03:00",
+      "system_cpu_percent": 17.9,
+      "ram_available_bytes": 834527232,
+      "ram_used_percent": 95.1,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:02.584-03:00",
+      "system_cpu_percent": 32.5,
+      "ram_available_bytes": 764411904,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:03.953-03:00",
+      "system_cpu_percent": 26.8,
+      "ram_available_bytes": 578166784,
+      "ram_used_percent": 96.6,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:05.290-03:00",
+      "system_cpu_percent": 28.0,
+      "ram_available_bytes": 532701184,
+      "ram_used_percent": 96.9,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:06.643-03:00",
+      "system_cpu_percent": 17.3,
+      "ram_available_bytes": 571244544,
+      "ram_used_percent": 96.7,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:07.983-03:00",
+      "system_cpu_percent": 21.1,
+      "ram_available_bytes": 757972992,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:09.309-03:00",
+      "system_cpu_percent": 22.6,
+      "ram_available_bytes": 737800192,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:10.627-03:00",
+      "system_cpu_percent": 15.5,
+      "ram_available_bytes": 729145344,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:11.999-03:00",
+      "system_cpu_percent": 23.9,
+      "ram_available_bytes": 729169920,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 65851392
+    },
+    {
+      "at": "2026-11-03T00:32:13.435-03:00",
+      "system_cpu_percent": 29.9,
+      "ram_available_bytes": 703873024,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 65916928
+    },
+    {
+      "at": "2026-11-03T00:32:14.771-03:00",
+      "system_cpu_percent": 16.4,
+      "ram_available_bytes": 689455104,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65916928
+    },
+    {
+      "at": "2026-11-03T00:32:16.097-03:00",
+      "system_cpu_percent": 16.4,
+      "ram_available_bytes": 678817792,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65916928
+    },
+    {
+      "at": "2026-11-03T00:32:17.429-03:00",
+      "system_cpu_percent": 13.4,
+      "ram_available_bytes": 689246208,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65916928
+    },
+    {
+      "at": "2026-11-03T00:32:18.745-03:00",
+      "system_cpu_percent": 23.9,
+      "ram_available_bytes": 689295360,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65916928
+    },
+    {
+      "at": "2026-11-03T00:32:20.064-03:00",
+      "system_cpu_percent": 21.3,
+      "ram_available_bytes": 704933888,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:32:21.384-03:00",
+      "system_cpu_percent": 22.4,
+      "ram_available_bytes": 668073984,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:32:22.710-03:00",
+      "system_cpu_percent": 18.2,
+      "ram_available_bytes": 655015936,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:32:24.038-03:00",
+      "system_cpu_percent": 17.2,
+      "ram_available_bytes": 661463040,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66002944
+    },
+    {
+      "at": "2026-11-03T00:32:25.370-03:00",
+      "system_cpu_percent": 51.6,
+      "ram_available_bytes": 798289920,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 66007040
+    },
+    {
+      "at": "2026-11-03T00:32:26.702-03:00",
+      "system_cpu_percent": 28.8,
+      "ram_available_bytes": 712843264,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 66179072
+    },
+    {
+      "at": "2026-11-03T00:32:28.121-03:00",
+      "system_cpu_percent": 19.1,
+      "ram_available_bytes": 771530752,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66179072
+    },
+    {
+      "at": "2026-11-03T00:32:29.465-03:00",
+      "system_cpu_percent": 20.0,
+      "ram_available_bytes": 754307072,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66179072
+    },
+    {
+      "at": "2026-11-03T00:32:30.800-03:00",
+      "system_cpu_percent": 20.2,
+      "ram_available_bytes": 696004608,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 66179072
+    },
+    {
+      "at": "2026-11-03T00:32:32.139-03:00",
+      "system_cpu_percent": 25.8,
+      "ram_available_bytes": 683614208,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66179072
+    },
+    {
+      "at": "2026-11-03T00:32:33.454-03:00",
+      "system_cpu_percent": 16.3,
+      "ram_available_bytes": 685854720,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66179072
+    },
+    {
+      "at": "2026-11-03T00:32:34.780-03:00",
+      "system_cpu_percent": 23.3,
+      "ram_available_bytes": 689938432,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66187264
+    },
+    {
+      "at": "2026-11-03T00:32:36.092-03:00",
+      "system_cpu_percent": 19.4,
+      "ram_available_bytes": 677609472,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66187264
+    },
+    {
+      "at": "2026-11-03T00:32:37.414-03:00",
+      "system_cpu_percent": 23.9,
+      "ram_available_bytes": 708132864,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 66187264
+    },
+    {
+      "at": "2026-11-03T00:32:38.729-03:00",
+      "system_cpu_percent": 20.0,
+      "ram_available_bytes": 747929600,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66146304
+    },
+    {
+      "at": "2026-11-03T00:32:40.044-03:00",
+      "system_cpu_percent": 27.4,
+      "ram_available_bytes": 715251712,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 66146304
+    },
+    {
+      "at": "2026-11-03T00:32:41.366-03:00",
+      "system_cpu_percent": 24.7,
+      "ram_available_bytes": 679383040,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66146304
+    },
+    {
+      "at": "2026-11-03T00:32:42.686-03:00",
+      "system_cpu_percent": 25.0,
+      "ram_available_bytes": 802164736,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 66146304
+    },
+    {
+      "at": "2026-11-03T00:32:43.992-03:00",
+      "system_cpu_percent": 17.5,
+      "ram_available_bytes": 796086272,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 66146304
+    },
+    {
+      "at": "2026-11-03T00:32:45.313-03:00",
+      "system_cpu_percent": 17.0,
+      "ram_available_bytes": 795332608,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66146304
+    },
+    {
+      "at": "2026-11-03T00:32:46.654-03:00",
+      "system_cpu_percent": 27.1,
+      "ram_available_bytes": 785313792,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66154496
+    },
+    {
+      "at": "2026-11-03T00:32:48.008-03:00",
+      "system_cpu_percent": 22.2,
+      "ram_available_bytes": 797216768,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 66154496
+    },
+    {
+      "at": "2026-11-03T00:32:49.340-03:00",
+      "system_cpu_percent": 20.5,
+      "ram_available_bytes": 771084288,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66154496
+    },
+    {
+      "at": "2026-11-03T00:32:50.657-03:00",
+      "system_cpu_percent": 27.1,
+      "ram_available_bytes": 760995840,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66154496
+    },
+    {
+      "at": "2026-11-03T00:32:51.973-03:00",
+      "system_cpu_percent": 20.3,
+      "ram_available_bytes": 749985792,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66138112
+    },
+    {
+      "at": "2026-11-03T00:32:53.296-03:00",
+      "system_cpu_percent": 23.4,
+      "ram_available_bytes": 666771456,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66138112
+    },
+    {
+      "at": "2026-11-03T00:32:54.626-03:00",
+      "system_cpu_percent": 30.1,
+      "ram_available_bytes": 715120640,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 66138112
+    },
+    {
+      "at": "2026-11-03T00:32:55.974-03:00",
+      "system_cpu_percent": 26.1,
+      "ram_available_bytes": 720736256,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 66138112
+    },
+    {
+      "at": "2026-11-03T00:32:57.343-03:00",
+      "system_cpu_percent": 27.8,
+      "ram_available_bytes": 700936192,
+      "ram_used_percent": 95.9,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:32:58.740-03:00",
+      "system_cpu_percent": 31.2,
+      "ram_available_bytes": 681127936,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:00.088-03:00",
+      "system_cpu_percent": 19.5,
+      "ram_available_bytes": 816304128,
+      "ram_used_percent": 95.2,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:01.476-03:00",
+      "system_cpu_percent": 22.2,
+      "ram_available_bytes": 818221056,
+      "ram_used_percent": 95.2,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:02.806-03:00",
+      "system_cpu_percent": 17.2,
+      "ram_available_bytes": 792072192,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:04.126-03:00",
+      "system_cpu_percent": 22.5,
+      "ram_available_bytes": 786722816,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:05.486-03:00",
+      "system_cpu_percent": 35.8,
+      "ram_available_bytes": 791252992,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:06.842-03:00",
+      "system_cpu_percent": 27.0,
+      "ram_available_bytes": 773632000,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:08.158-03:00",
+      "system_cpu_percent": 18.6,
+      "ram_available_bytes": 763682816,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66035712
+    },
+    {
+      "at": "2026-11-03T00:33:09.541-03:00",
+      "system_cpu_percent": 26.2,
+      "ram_available_bytes": 751833088,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66134016
+    },
+    {
+      "at": "2026-11-03T00:33:11.136-03:00",
+      "system_cpu_percent": 18.5,
+      "ram_available_bytes": 757800960,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:12.459-03:00",
+      "system_cpu_percent": 20.5,
+      "ram_available_bytes": 783802368,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:13.779-03:00",
+      "system_cpu_percent": 19.1,
+      "ram_available_bytes": 782917632,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:15.108-03:00",
+      "system_cpu_percent": 13.1,
+      "ram_available_bytes": 778260480,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:16.417-03:00",
+      "system_cpu_percent": 16.3,
+      "ram_available_bytes": 779735040,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:17.789-03:00",
+      "system_cpu_percent": 22.5,
+      "ram_available_bytes": 789291008,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:19.109-03:00",
+      "system_cpu_percent": 16.6,
+      "ram_available_bytes": 739479552,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:20.433-03:00",
+      "system_cpu_percent": 22.6,
+      "ram_available_bytes": 719507456,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:21.753-03:00",
+      "system_cpu_percent": 23.5,
+      "ram_available_bytes": 710955008,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 66158592
+    },
+    {
+      "at": "2026-11-03T00:33:23.061-03:00",
+      "system_cpu_percent": 26.0,
+      "ram_available_bytes": 726212608,
+      "ram_used_percent": 95.8,
+      "ollama_process_rss_bytes": 65974272
+    },
+    {
+      "at": "2026-11-03T00:33:24.383-03:00",
+      "system_cpu_percent": 28.7,
+      "ram_available_bytes": 821620736,
+      "ram_used_percent": 95.2,
+      "ollama_process_rss_bytes": 65974272
+    },
+    {
+      "at": "2026-11-03T00:33:25.726-03:00",
+      "system_cpu_percent": 20.0,
+      "ram_available_bytes": 812654592,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 65974272
+    },
+    {
+      "at": "2026-11-03T00:33:27.068-03:00",
+      "system_cpu_percent": 36.0,
+      "ram_available_bytes": 800841728,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 65974272
+    },
+    {
+      "at": "2026-11-03T00:33:28.462-03:00",
+      "system_cpu_percent": 68.9,
+      "ram_available_bytes": 662761472,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66080768
+    },
+    {
+      "at": "2026-11-03T00:33:29.801-03:00",
+      "system_cpu_percent": 49.6,
+      "ram_available_bytes": 659046400,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66080768
+    },
+    {
+      "at": "2026-11-03T00:33:31.134-03:00",
+      "system_cpu_percent": 40.0,
+      "ram_available_bytes": 765440000,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66080768
+    },
+    {
+      "at": "2026-11-03T00:33:32.552-03:00",
+      "system_cpu_percent": 51.8,
+      "ram_available_bytes": 732921856,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 66080768
+    },
+    {
+      "at": "2026-11-03T00:33:33.909-03:00",
+      "system_cpu_percent": 56.0,
+      "ram_available_bytes": 794951680,
+      "ram_used_percent": 95.4,
+      "ollama_process_rss_bytes": 66097152
+    },
+    {
+      "at": "2026-11-03T00:33:35.258-03:00",
+      "system_cpu_percent": 49.1,
+      "ram_available_bytes": 755949568,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66121728
+    },
+    {
+      "at": "2026-11-03T00:33:36.622-03:00",
+      "system_cpu_percent": 29.6,
+      "ram_available_bytes": 948805632,
+      "ram_used_percent": 94.5,
+      "ollama_process_rss_bytes": 66121728
+    },
+    {
+      "at": "2026-11-03T00:33:38.000-03:00",
+      "system_cpu_percent": 40.0,
+      "ram_available_bytes": 1018675200,
+      "ram_used_percent": 94.0,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:39.336-03:00",
+      "system_cpu_percent": 28.0,
+      "ram_available_bytes": 1017339904,
+      "ram_used_percent": 94.1,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:40.686-03:00",
+      "system_cpu_percent": 40.5,
+      "ram_available_bytes": 1003614208,
+      "ram_used_percent": 94.1,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:42.029-03:00",
+      "system_cpu_percent": 31.2,
+      "ram_available_bytes": 990044160,
+      "ram_used_percent": 94.2,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:43.374-03:00",
+      "system_cpu_percent": 32.4,
+      "ram_available_bytes": 990789632,
+      "ram_used_percent": 94.2,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:44.733-03:00",
+      "system_cpu_percent": 35.0,
+      "ram_available_bytes": 964567040,
+      "ram_used_percent": 94.4,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:46.074-03:00",
+      "system_cpu_percent": 40.9,
+      "ram_available_bytes": 933552128,
+      "ram_used_percent": 94.5,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:47.415-03:00",
+      "system_cpu_percent": 48.0,
+      "ram_available_bytes": 928612352,
+      "ram_used_percent": 94.6,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:48.763-03:00",
+      "system_cpu_percent": 44.9,
+      "ram_available_bytes": 883695616,
+      "ram_used_percent": 94.8,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:50.130-03:00",
+      "system_cpu_percent": 52.0,
+      "ram_available_bytes": 810512384,
+      "ram_used_percent": 95.3,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:51.491-03:00",
+      "system_cpu_percent": 31.4,
+      "ram_available_bytes": 767344640,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:52.868-03:00",
+      "system_cpu_percent": 44.9,
+      "ram_available_bytes": 750731264,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:54.346-03:00",
+      "system_cpu_percent": 46.8,
+      "ram_available_bytes": 570130432,
+      "ram_used_percent": 96.7,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:55.818-03:00",
+      "system_cpu_percent": 50.2,
+      "ram_available_bytes": 565026816,
+      "ram_used_percent": 96.7,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:57.268-03:00",
+      "system_cpu_percent": 41.6,
+      "ram_available_bytes": 522031104,
+      "ram_used_percent": 97.0,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:58.609-03:00",
+      "system_cpu_percent": 49.7,
+      "ram_available_bytes": 487645184,
+      "ram_used_percent": 97.2,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:33:59.961-03:00",
+      "system_cpu_percent": 57.4,
+      "ram_available_bytes": 455278592,
+      "ram_used_percent": 97.3,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:34:01.338-03:00",
+      "system_cpu_percent": 64.1,
+      "ram_available_bytes": 413794304,
+      "ram_used_percent": 97.6,
+      "ollama_process_rss_bytes": 66166784
+    },
+    {
+      "at": "2026-11-03T00:34:02.729-03:00",
+      "system_cpu_percent": 64.7,
+      "ram_available_bytes": 367525888,
+      "ram_used_percent": 97.9,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:04.098-03:00",
+      "system_cpu_percent": 65.1,
+      "ram_available_bytes": 385077248,
+      "ram_used_percent": 97.8,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:05.492-03:00",
+      "system_cpu_percent": 65.6,
+      "ram_available_bytes": 353837056,
+      "ram_used_percent": 97.9,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:06.861-03:00",
+      "system_cpu_percent": 62.6,
+      "ram_available_bytes": 339185664,
+      "ram_used_percent": 98.0,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:08.214-03:00",
+      "system_cpu_percent": 45.8,
+      "ram_available_bytes": 337293312,
+      "ram_used_percent": 98.0,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:09.567-03:00",
+      "system_cpu_percent": 57.1,
+      "ram_available_bytes": 315883520,
+      "ram_used_percent": 98.2,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:10.902-03:00",
+      "system_cpu_percent": 44.4,
+      "ram_available_bytes": 762793984,
+      "ram_used_percent": 95.5,
+      "ollama_process_rss_bytes": 66191360
+    },
+    {
+      "at": "2026-11-03T00:34:12.266-03:00",
+      "system_cpu_percent": 63.1,
+      "ram_available_bytes": 743931904,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:13.792-03:00",
+      "system_cpu_percent": 66.7,
+      "ram_available_bytes": 511021056,
+      "ram_used_percent": 97.0,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:15.303-03:00",
+      "system_cpu_percent": 67.1,
+      "ram_available_bytes": 466653184,
+      "ram_used_percent": 97.3,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:16.663-03:00",
+      "system_cpu_percent": 54.5,
+      "ram_available_bytes": 399220736,
+      "ram_used_percent": 97.7,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:18.008-03:00",
+      "system_cpu_percent": 41.3,
+      "ram_available_bytes": 386916352,
+      "ram_used_percent": 97.7,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:19.360-03:00",
+      "system_cpu_percent": 51.5,
+      "ram_available_bytes": 378200064,
+      "ram_used_percent": 97.8,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:20.719-03:00",
+      "system_cpu_percent": 43.0,
+      "ram_available_bytes": 359428096,
+      "ram_used_percent": 97.9,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:22.072-03:00",
+      "system_cpu_percent": 48.0,
+      "ram_available_bytes": 333094912,
+      "ram_used_percent": 98.1,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:23.485-03:00",
+      "system_cpu_percent": 52.6,
+      "ram_available_bytes": 482045952,
+      "ram_used_percent": 97.2,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:24.868-03:00",
+      "system_cpu_percent": 65.0,
+      "ram_available_bytes": 682217472,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 65867776
+    },
+    {
+      "at": "2026-11-03T00:34:26.218-03:00",
+      "system_cpu_percent": 65.3,
+      "ram_available_bytes": 679522304,
+      "ram_used_percent": 96.0,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:27.550-03:00",
+      "system_cpu_percent": 51.0,
+      "ram_available_bytes": 669810688,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:28.893-03:00",
+      "system_cpu_percent": 48.6,
+      "ram_available_bytes": 666759168,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:30.241-03:00",
+      "system_cpu_percent": 48.6,
+      "ram_available_bytes": 666181632,
+      "ram_used_percent": 96.1,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:31.574-03:00",
+      "system_cpu_percent": 46.8,
+      "ram_available_bytes": 596365312,
+      "ram_used_percent": 96.5,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:32.915-03:00",
+      "system_cpu_percent": 48.7,
+      "ram_available_bytes": 594120704,
+      "ram_used_percent": 96.5,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:34.392-03:00",
+      "system_cpu_percent": 78.6,
+      "ram_available_bytes": 434151424,
+      "ram_used_percent": 97.5,
+      "ollama_process_rss_bytes": 66039808
+    },
+    {
+      "at": "2026-11-03T00:34:35.790-03:00",
+      "system_cpu_percent": 73.4,
+      "ram_available_bytes": 535871488,
+      "ram_used_percent": 96.9,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:37.282-03:00",
+      "system_cpu_percent": 69.9,
+      "ram_available_bytes": 500301824,
+      "ram_used_percent": 97.1,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:38.648-03:00",
+      "system_cpu_percent": 62.9,
+      "ram_available_bytes": 451821568,
+      "ram_used_percent": 97.4,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:40.022-03:00",
+      "system_cpu_percent": 54.8,
+      "ram_available_bytes": 477958144,
+      "ram_used_percent": 97.2,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:41.364-03:00",
+      "system_cpu_percent": 61.0,
+      "ram_available_bytes": 497393664,
+      "ram_used_percent": 97.1,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:42.714-03:00",
+      "system_cpu_percent": 55.8,
+      "ram_available_bytes": 453881856,
+      "ram_used_percent": 97.3,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:44.115-03:00",
+      "system_cpu_percent": 64.3,
+      "ram_available_bytes": 876617728,
+      "ram_used_percent": 94.9,
+      "ollama_process_rss_bytes": 65486848
+    },
+    {
+      "at": "2026-11-03T00:34:45.473-03:00",
+      "system_cpu_percent": 61.1,
+      "ram_available_bytes": 867860480,
+      "ram_used_percent": 94.9,
+      "ollama_process_rss_bytes": 65536000
+    },
+    {
+      "at": "2026-11-03T00:34:46.831-03:00",
+      "system_cpu_percent": 45.8,
+      "ram_available_bytes": 838238208,
+      "ram_used_percent": 95.1,
+      "ollama_process_rss_bytes": 65536000
+    },
+    {
+      "at": "2026-11-03T00:34:48.181-03:00",
+      "system_cpu_percent": 53.9,
+      "ram_available_bytes": 921821184,
+      "ram_used_percent": 94.6,
+      "ollama_process_rss_bytes": 65536000
+    },
+    {
+      "at": "2026-11-03T00:34:49.503-03:00",
+      "system_cpu_percent": 28.9,
+      "ram_available_bytes": 856154112,
+      "ram_used_percent": 95.0,
+      "ollama_process_rss_bytes": 65544192
+    },
+    {
+      "at": "2026-11-03T00:34:50.936-03:00",
+      "system_cpu_percent": 53.0,
+      "ram_available_bytes": 851120128,
+      "ram_used_percent": 95.0,
+      "ollama_process_rss_bytes": 65544192
+    },
+    {
+      "at": "2026-11-03T00:34:52.271-03:00",
+      "system_cpu_percent": 60.9,
+      "ram_available_bytes": 846970880,
+      "ram_used_percent": 95.1,
+      "ollama_process_rss_bytes": 65544192
+    },
+    {
+      "at": "2026-11-03T00:34:53.727-03:00",
+      "system_cpu_percent": 61.5,
+      "ram_available_bytes": 650211328,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 65552384
+    },
+    {
+      "at": "2026-11-03T00:34:55.236-03:00",
+      "system_cpu_percent": 68.8,
+      "ram_available_bytes": 540573696,
+      "ram_used_percent": 96.8,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:34:56.585-03:00",
+      "system_cpu_percent": 53.8,
+      "ram_available_bytes": 505540608,
+      "ram_used_percent": 97.0,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:34:57.930-03:00",
+      "system_cpu_percent": 55.3,
+      "ram_available_bytes": 484945920,
+      "ram_used_percent": 97.2,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:34:59.281-03:00",
+      "system_cpu_percent": 40.9,
+      "ram_available_bytes": 475389952,
+      "ram_used_percent": 97.2,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:35:00.629-03:00",
+      "system_cpu_percent": 50.3,
+      "ram_available_bytes": 463904768,
+      "ram_used_percent": 97.3,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:35:01.987-03:00",
+      "system_cpu_percent": 37.3,
+      "ram_available_bytes": 534548480,
+      "ram_used_percent": 96.9,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:35:03.319-03:00",
+      "system_cpu_percent": 43.5,
+      "ram_available_bytes": 755806208,
+      "ram_used_percent": 95.6,
+      "ollama_process_rss_bytes": 65712128
+    },
+    {
+      "at": "2026-11-03T00:35:04.675-03:00",
+      "system_cpu_percent": 47.2,
+      "ram_available_bytes": 742199296,
+      "ram_used_percent": 95.7,
+      "ollama_process_rss_bytes": 65720320
+    },
+    {
+      "at": "2026-11-03T00:35:06.034-03:00",
+      "system_cpu_percent": 51.9,
+      "ram_available_bytes": 647897088,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:07.386-03:00",
+      "system_cpu_percent": 42.2,
+      "ram_available_bytes": 647852032,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:08.739-03:00",
+      "system_cpu_percent": 48.4,
+      "ram_available_bytes": 648060928,
+      "ram_used_percent": 96.2,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:10.101-03:00",
+      "system_cpu_percent": 43.7,
+      "ram_available_bytes": 625508352,
+      "ram_used_percent": 96.3,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:11.459-03:00",
+      "system_cpu_percent": 50.3,
+      "ram_available_bytes": 603262976,
+      "ram_used_percent": 96.5,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:12.845-03:00",
+      "system_cpu_percent": 52.5,
+      "ram_available_bytes": 585515008,
+      "ram_used_percent": 96.6,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:14.251-03:00",
+      "system_cpu_percent": 54.9,
+      "ram_available_bytes": 516722688,
+      "ram_used_percent": 97.0,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:15.674-03:00",
+      "system_cpu_percent": 40.9,
+      "ram_available_bytes": 530952192,
+      "ram_used_percent": 96.9,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:17.036-03:00",
+      "system_cpu_percent": 36.6,
+      "ram_available_bytes": 504696832,
+      "ram_used_percent": 97.1,
+      "ollama_process_rss_bytes": 65736704
+    },
+    {
+      "at": "2026-11-03T00:35:18.367-03:00",
+      "system_cpu_percent": 37.2,
+      "ram_available_bytes": 456105984,
+      "ram_used_percent": 97.3,
+      "ollama_process_rss_bytes": 65839104
+    },
+    {
+      "at": "2026-11-03T00:35:19.688-03:00",
+      "system_cpu_percent": 45.3,
+      "ram_available_bytes": 415379456,
+      "ram_used_percent": 97.6,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:35:21.014-03:00",
+      "system_cpu_percent": 37.4,
+      "ram_available_bytes": 392065024,
+      "ram_used_percent": 97.7,
+      "ollama_process_rss_bytes": 65863680
+    },
+    {
+      "at": "2026-11-03T00:35:22.400-03:00",
+      "system_cpu_percent": 35.0,
+      "ram_available_bytes": 309432320,
+      "ram_used_percent": 98.2,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:23.734-03:00",
+      "system_cpu_percent": 30.3,
+      "ram_available_bytes": 375365632,
+      "ram_used_percent": 97.8,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:25.060-03:00",
+      "system_cpu_percent": 28.2,
+      "ram_available_bytes": 379498496,
+      "ram_used_percent": 97.8,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:26.394-03:00",
+      "system_cpu_percent": 25.8,
+      "ram_available_bytes": 368766976,
+      "ram_used_percent": 97.8,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:27.765-03:00",
+      "system_cpu_percent": 41.1,
+      "ram_available_bytes": 365203456,
+      "ram_used_percent": 97.9,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:29.194-03:00",
+      "system_cpu_percent": 38.2,
+      "ram_available_bytes": 348004352,
+      "ram_used_percent": 98.0,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:30.532-03:00",
+      "system_cpu_percent": 30.4,
+      "ram_available_bytes": 304263168,
+      "ram_used_percent": 98.2,
+      "ollama_process_rss_bytes": 65871872
+    },
+    {
+      "at": "2026-11-03T00:35:31.901-03:00",
+      "system_cpu_percent": 30.5,
+      "ram_available_bytes": 295100416,
+      "ram_used_percent": 98.3,
+      "ollama_process_rss_bytes": 65789952
+    },
+    {
+      "at": "2026-11-03T00:35:33.257-03:00",
+      "system_cpu_percent": 25.8,
+      "ram_available_bytes": 311930880,
+      "ram_used_percent": 98.2,
+      "ollama_process_rss_bytes": 65789952
+    },
+    {
+      "at": "2026-11-03T00:35:34.603-03:00",
+      "system_cpu_percent": 20.9,
+      "ram_available_bytes": 295358464,
+      "ram_used_percent": 98.3,
+      "ollama_process_rss_bytes": 65789952
+    },
+    {
+      "at": "2026-11-03T00:35:36.047-03:00",
+      "system_cpu_percent": 30.9,
+      "ram_available_bytes": 305758208,
+      "ram_used_percent": 98.2,
+      "ollama_process_rss_bytes": 65789952
+    },
+    {
+      "at": "2026-11-03T00:35:37.378-03:00",
+      "system_cpu_percent": 39.8,
+      "ram_available_bytes": 331464704,
+      "ram_used_percent": 98.1,
+      "ollama_process_rss_bytes": 65789952
+    },
+    {
+      "at": "2026-11-03T00:35:38.699-03:00",
+      "system_cpu_percent": 23.0,
+      "ram_available_bytes": 285380608,
+      "ram_used_percent": 98.3,
+      "ollama_process_rss_bytes": 65789952
+    }
+  ],
+  "sample_interval_s": 1.0,
+  "system_cpu_percent_mean": 35.00204081632653,
+  "system_cpu_percent_max": 78.6,
+  "system_cpu_percent_min": 0.0,
+  "ram_available_bytes_mean": 827938657.1755102,
+  "ram_available_bytes_max": 3700031488,
+  "ram_available_bytes_min": 282058752,
+  "ram_used_percent_mean": 95.16367346938776,
+  "ram_used_percent_max": 98.4,
+  "ram_used_percent_min": 78.4,
+  "ollama_process_rss_bytes_mean": 65971078.79183673,
+  "ollama_process_rss_bytes_max": 66461696,
+  "ollama_process_rss_bytes_min": 65486848
+}

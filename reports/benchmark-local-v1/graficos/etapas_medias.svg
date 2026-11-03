@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24" y="34" font-size="20" font-family="Arial" font-weight="bold">Médias observadas por etapa no servidor</text>
+<text x="24" y="86" font-size="13" font-family="Arial">retrieval_s</text>
+<rect x="260" y="65" width="11.1" height="28" fill="#2672a8" rx="4"/>
+<text x="281.1" y="85" font-size="12" font-family="Arial">0.12 s</text>
+<text x="24" y="134" font-size="13" font-family="Arial">llm_total_s</text>
+<rect x="260" y="113" width="620.0" height="28" fill="#2672a8" rx="4"/>
+<text x="890.0" y="133" font-size="12" font-family="Arial">6.85 s</text>
+<text x="24" y="182" font-size="13" font-family="Arial">other_or_unmeasured_s</text>
+<rect x="260" y="161" width="0.0" height="28" fill="#2672a8" rx="4"/>
+<text x="270.0" y="181" font-size="12" font-family="Arial">0.00 s</text>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "recorded_at": "2026-11-03T00:45:17-03:00",
+  "frontend_url": "http://127.0.0.1:5173/",
+  "backend_url": "http://127.0.0.1:8000",
+  "navigation": {
+    "status": "passed",
+    "screens": [
+      "Gestão",
+      "Interconexão",
+      "Diagrama H",
+      "Alertas & Diagnóstico",
+      "LCBR"
+    ],
+    "method": "Navegação visual com árvore de acessibilidade; título de cada tela confirmado."
+  },
+  "chat_success": {
+    "status": "passed",
+    "question": "Qual é a disponibilidade mínima mensal do PPI-01 Boreal?",
+    "answer": "O PPI-01 Boreal tem uma disponibilidade mínima mensal de 99,5%.",
+    "loading_indicator_observed": "Consultando documentos e o modelo local… Isso pode levar alguns minutos.",
+    "user_perceived_latency_s": 3.505,
+    "sources_visible": [
+      {
+        "title": "Acordo de Interconexão de Voz — PPI-01 · Boreal",
+        "page": 6,
+        "link": "/documents/flowdesk.pdf#page=6"
+      }
+    ],
+    "notes": "A interface também mostrou quatro fontes adicionais menos relevantes no painel; a resposta e a fonte principal estavam corretas."
+  },
+  "backend_unavailable": {
+    "status": "passed_after_fix",
+    "method": "FastAPI iniciado para a avaliação foi encerrado; o proxy local do Vite retornou HTTP 502.",
+    "observed_ui_message": "Não foi possível conectar à API local. Inicie o backend FastAPI na porta 8000.",
+    "user_perceived_latency_s": 0.403,
+    "fix": "O adaptador agora converte HTTP 502/503/504 do proxy em orientação para iniciar o FastAPI."
+  },
+  "timeout": {
+    "status": "passed_simulated",
+    "configured_timeout_ms": 180000,
+    "asserted_ui_error": "A consulta ao RAG local excedeu 180 segundos. Tente novamente.",
+    "method": "Teste Node local disparou imediatamente o callback do timer e confirmou AbortController/AbortError; não aguardou 180 segundos nem representa uma chamada lenta real."
+  },
+  "browser_errors": {
+    "visible_runtime_error": "none observed during navigation and chat checks",
+    "console_log_capture": "not_collected; the available computer-use surface exposes accessibility and screenshots but no browser console log API"
+  },
+  "frontend_checks": {
+    "node_test": {
+      "status": "passed",
+      "passed": 40,
+      "failed": 0
+    },
+    "production_build": {
+      "status": "passed",
+      "warning": "JavaScript bundle 1680.50 kB minified exceeds Vite's 500 kB advisory threshold."
+    },
+    "lint": {
+      "status": "passed_with_warnings",
+      "errors": 0,
+      "warnings": 14,
+      "notes": "Warnings are in existing application components and hooks; no new lint warning in agentAdapter.js or the added test."
+    }
+  }
+}

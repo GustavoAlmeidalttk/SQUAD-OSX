@@ -21,6 +21,9 @@ export async function askAgent(pergunta, contexto = {}) {
 
     const data = await response.json().catch(() => ({}));
     if (!response.ok) {
+      if ([502, 503, 504].includes(response.status)) {
+        throw new Error("Não foi possível conectar à API local. Inicie o backend FastAPI na porta 8000.");
+      }
       throw new Error(data.detail || "A API local não conseguiu responder à pergunta.");
     }
 

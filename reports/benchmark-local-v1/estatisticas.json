@@ -1,0 +1,244 @@
+{
+  "run_id": "20261103-003005-8ac5b4",
+  "summary": {
+    "hot_call_count": 24,
+    "hot_success_count": 24,
+    "hot_failure_count": 0,
+    "hot_metrics": {
+      "elapsed_client_s": {
+        "count": 24,
+        "mean": 6.983395833333334,
+        "median": 7.2113,
+        "min": 1.196,
+        "max": 15.6929,
+        "stdev_sample": 4.245482168701748,
+        "p90_linear": 11.862,
+        "p95_linear": 12.348129999999998
+      },
+      "total_s": {
+        "count": 24,
+        "mean": 6.974291666666667,
+        "median": 7.1965,
+        "min": 1.193,
+        "max": 15.684,
+        "stdev_sample": 4.243995579221222,
+        "p90_linear": 11.853399999999999,
+        "p95_linear": 12.333799999999998
+      },
+      "retrieval_s": {
+        "count": 24,
+        "mean": 0.12216666666666666,
+        "median": 0.096,
+        "min": 0.093,
+        "max": 0.349,
+        "stdev_sample": 0.05698868435862979,
+        "p90_linear": 0.1679,
+        "p95_linear": 0.20229999999999992
+      },
+      "embed_query_s": {
+        "count": 24,
+        "mean": 0.122125,
+        "median": 0.096,
+        "min": 0.093,
+        "max": 0.349,
+        "stdev_sample": 0.05700977223629982,
+        "p90_linear": 0.1679,
+        "p95_linear": 0.20229999999999992
+      },
+      "embed_load_s": {
+        "count": 24,
+        "mean": 0.0045,
+        "median": 0.004,
+        "min": 0.003,
+        "max": 0.013,
+        "stdev_sample": 0.0018650096164806273,
+        "p90_linear": 0.005,
+        "p95_linear": 0.005
+      },
+      "similarity_s": {
+        "count": 24,
+        "mean": 8.333333333333334e-06,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0001,
+        "stdev_sample": 2.8232985128663998e-05,
+        "p90_linear": 0.0,
+        "p95_linear": 8.499999999999979e-05
+      },
+      "llm_ttft_s": {
+        "count": 24,
+        "mean": 3.4844583333333334,
+        "median": 0.5055000000000001,
+        "min": 0.077,
+        "max": 8.911,
+        "stdev_sample": 3.513841116142384,
+        "p90_linear": 8.3215,
+        "p95_linear": 8.571449999999999
+      },
+      "llm_load_s": {
+        "count": 24,
+        "mean": 0.005833333333333334,
+        "median": 0.005,
+        "min": 0.004,
+        "max": 0.015,
+        "stdev_sample": 0.002389590954020422,
+        "p90_linear": 0.007699999999999999,
+        "p95_linear": 0.009699999999999997
+      },
+      "llm_prompt_eval_s": {
+        "count": 24,
+        "mean": 3.1339166666666665,
+        "median": 0.064,
+        "min": 0.053,
+        "max": 8.712,
+        "stdev_sample": 3.5341486880542194,
+        "p90_linear": 8.081299999999999,
+        "p95_linear": 8.20885
+      },
+      "llm_eval_s": {
+        "count": 24,
+        "mean": 3.3673333333333333,
+        "median": 3.0295,
+        "min": 0.962,
+        "max": 6.784,
+        "stdev_sample": 2.1543708991291384,
+        "p90_linear": 6.5214,
+        "p95_linear": 6.6698
+      },
+      "llm_gen_tok_s": {
+        "count": 24,
+        "mean": 23.03125,
+        "median": 22.880000000000003,
+        "min": 22.27,
+        "max": 23.9,
+        "stdev_sample": 0.4170529368964004,
+        "p90_linear": 23.631999999999998,
+        "p95_linear": 23.7055
+      },
+      "llm_prompt_tokens": {
+        "count": 24,
+        "mean": 1943.625,
+        "median": 1955.5,
+        "min": 1839.0,
+        "max": 2020.0,
+        "stdev_sample": 52.2816889551208,
+        "p90_linear": 2008.3,
+        "p95_linear": 2020.0
+      },
+      "llm_output_tokens": {
+        "count": 24,
+        "mean": 76.875,
+        "median": 68.5,
+        "min": 23.0,
+        "max": 154.0,
+        "stdev_sample": 48.5147333067604,
+        "p90_linear": 147.7,
+        "p95_linear": 151.0
+      },
+      "llm_total_s": {
+        "count": 24,
+        "mean": 6.851875,
+        "median": 7.101,
+        "min": 1.089,
+        "max": 15.582,
+        "stdev_sample": 4.224389498598533,
+        "p90_linear": 11.733600000000001,
+        "p95_linear": 12.177549999999998
+      }
+    },
+    "rounds": {
+      "1": {
+        "call_count": 8,
+        "client_latency_s": {
+          "count": 8,
+          "mean": 10.2989125,
+          "median": 10.66395,
+          "min": 1.196,
+          "max": 15.6929,
+          "stdev_sample": 4.132902075656316,
+          "p90_linear": 13.40635,
+          "p95_linear": 14.549624999999999
+        },
+        "server_total_s": {
+          "count": 8,
+          "mean": 10.2895,
+          "median": 10.655000000000001,
+          "min": 1.193,
+          "max": 15.684,
+          "stdev_sample": 4.129686740108573,
+          "p90_linear": 13.392199999999999,
+          "p95_linear": 14.538099999999998
+        }
+      },
+      "2": {
+        "call_count": 8,
+        "client_latency_s": {
+          "count": 8,
+          "mean": 5.5742,
+          "median": 5.8842,
+          "min": 1.513,
+          "max": 11.7388,
+          "stdev_sample": 3.448976562899286,
+          "p90_linear": 8.665799999999999,
+          "p95_linear": 10.202299999999997
+        },
+        "server_total_s": {
+          "count": 8,
+          "mean": 5.5588750000000005,
+          "median": 5.8545,
+          "min": 1.51,
+          "max": 11.736,
+          "stdev_sample": 3.4483606224034715,
+          "p90_linear": 8.649,
+          "p95_linear": 10.192499999999999
+        }
+      },
+      "3": {
+        "call_count": 8,
+        "client_latency_s": {
+          "count": 8,
+          "mean": 5.077075,
+          "median": 4.58325,
+          "min": 1.5403,
+          "max": 11.9046,
+          "stdev_sample": 3.355595728991884,
+          "p90_linear": 8.615929999999999,
+          "p95_linear": 10.260264999999997
+        },
+        "server_total_s": {
+          "count": 8,
+          "mean": 5.0745,
+          "median": 4.580500000000001,
+          "min": 1.538,
+          "max": 11.902,
+          "stdev_sample": 3.355596348958387,
+          "p90_linear": 8.613399999999999,
+          "p95_linear": 10.257699999999996
+        }
+      }
+    },
+    "calls_over_30s_client": 0,
+    "calls_over_30s_client_percent": 0.0,
+    "stage_means_s": {
+      "retrieval_s": 0.12216666666666666,
+      "llm_total_s": 6.851875,
+      "other_or_unmeasured_s": 0.0003333333333333799
+    },
+    "cold_vs_hot": {
+      "cold_verified": true,
+      "cold_elapsed_client_s": 40.9875,
+      "hot_median_client_s": 7.2113,
+      "difference_cold_minus_hot_median_s": 33.7762,
+      "relative_difference_percent": 468.38,
+      "verification": {
+        "ollama_ps_before": [],
+        "ollama_ps_after": [
+          "qwen2.5:3b",
+          "bge-m3:latest"
+        ],
+        "ps_after_error": null,
+        "method": "Qwen estava ausente no ollama ps antes e presente depois da primeira pergunta; mede cold load do LLM, não o embedding já aquecido pelo índice."
+      }
+    }
+  }
+}

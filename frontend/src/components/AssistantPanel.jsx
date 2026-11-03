@@ -4,12 +4,11 @@ import { C } from "../data/tokens";
 import ChatMessage from "./ChatMessage";
 
 export const QUICK_PROMPTS = [
-  { texto: "Por que a sessão AS65000↔Upstream Planalto está crítica?", contexto: {} },
-  { texto: "Essa sessão está dentro do SLA contratado?", contexto: {} },
-  { texto: "A extensão de numeração E.164 já exige interconexão de voz do nosso ISP?", contexto: {} },
-  { texto: "O que é o LCBR e como ele decide uma rota?", contexto: {} },
-  { texto: "Qual o histórico de alertas da rota DDD31 no período?", contexto: {} },
-  { texto: "Temos algum tráfego de trânsito hoje sem cobertura contratual clara?", contexto: { cenarioH: "transito" } },
+  { texto: "Qual é a disponibilidade mínima mensal do PPI-01 Boreal?", contexto: {} },
+  { texto: "Qual é o limite de ocupação vigente do PPI-05 Zéfiro?", contexto: {} },
+  { texto: "Qual é a disponibilidade mensal do PPI-03 Austral?", contexto: {} },
+  { texto: "Quais são as condições do acordo de trânsito IP do Upstream Planalto?", contexto: {} },
+  { texto: "Qual é o limite de ocupação do PPI-04 Zênite?", contexto: {} },
 ];
 
 // Painel do Assistente — replicado em todas as telas (ver App.jsx, que
@@ -27,15 +26,15 @@ export default function AssistantPanel({ mensagens, digitando, input, setInput, 
       className={`flex min-h-0 flex-col rounded-lg p-3 ${className}`}
       style={{ backgroundColor: C.panel, border: `1px solid ${C.border}` }}
     >
-      <p className="mb-2 text-sm font-semibold" style={{ color: C.text }}>Assistente</p>
+      <p className="mb-2 text-sm font-semibold" style={{ color: C.text }}>Assistente documental local</p>
 
       {mensagens.length === 0 && (
         <div className="mb-3">
           <p className="mb-1.5 text-[10px] uppercase tracking-wide" style={{ color: C.mutedSoft }}>Perguntas rápidas</p>
           <div className="grid grid-cols-1 gap-1.5">
             {QUICK_PROMPTS.map((q, i) => (
-              <button key={i} onClick={() => onQuickPrompt(q.texto, q.contexto)}
-                className="rounded-md px-2.5 py-1.5 text-left text-[11px] transition-colors"
+              <button key={i} disabled={digitando} onClick={() => onQuickPrompt(q.texto, q.contexto)}
+                className="rounded-md px-2.5 py-1.5 text-left text-[11px] transition-colors disabled:cursor-wait disabled:opacity-50"
                 style={{ backgroundColor: C.panel2, border: `1px solid ${C.border}`, color: C.muted }}>
                 {q.texto}
               </button>
@@ -49,7 +48,7 @@ export default function AssistantPanel({ mensagens, digitando, input, setInput, 
         {digitando && (
           <div className="flex justify-start">
             <div className="rounded-lg rounded-tl-sm px-3 py-2" style={{ backgroundColor: C.panel2, border: `1px solid ${C.border}` }}>
-              <span className="text-xs" style={{ color: C.mutedSoft }}>Assistente está digitando…</span>
+              <span className="text-xs" style={{ color: C.mutedSoft }}>Consultando documentos e o modelo local… Isso pode levar alguns minutos.</span>
             </div>
           </div>
         )}
@@ -57,11 +56,11 @@ export default function AssistantPanel({ mensagens, digitando, input, setInput, 
       </div>
 
       <form onSubmit={onSubmit} className="mt-2 flex items-center gap-2">
-        <input type="text" value={input} onChange={(e) => setInput(e.target.value)}
+        <input type="text" value={input} disabled={digitando} onChange={(e) => setInput(e.target.value)}
           placeholder="Pergunte sobre interconexão, alertas, SLA ou regulação…"
           className="flex-1 rounded-md px-3 py-2 text-xs outline-none"
           style={{ backgroundColor: C.panel2, border: `1px solid ${C.border}`, color: C.text }} />
-        <button type="submit" className="flex items-center justify-center rounded-md p-2"
+        <button type="submit" disabled={digitando} aria-label="Enviar pergunta" className="flex items-center justify-center rounded-md p-2 disabled:cursor-wait disabled:opacity-50"
           style={{ backgroundColor: `${C.accent}1A`, border: `1px solid ${C.accent}66`, color: C.accent }}>
           <Send size={15} />
         </button>

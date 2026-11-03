@@ -47,8 +47,6 @@ export default function ITXViewISPEdition() {
       },
     }));
     try {
-      const delay = 600 + Math.random() * 300;
-      await new Promise((resolve) => setTimeout(resolve, delay));
       const resultado = await askAgent(pergunta, contexto);
       setConversas((prev) => ({
         ...prev,
@@ -58,6 +56,14 @@ export default function ITXViewISPEdition() {
             ...prev[screenId].mensagens,
             { role: "agent", texto: resultado.resposta, intent: resultado.intent, citacoes: resultado.citacoes },
           ],
+        },
+      }));
+    } catch (error) {
+      setConversas((prev) => ({
+        ...prev,
+        [screenId]: {
+          ...prev[screenId],
+          mensagens: [...prev[screenId].mensagens, { role: "agent", texto: error.message || "Ocorreu um erro ao consultar o RAG local.", citacoes: [] }],
         },
       }));
     } finally {

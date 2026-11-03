@@ -32,7 +32,7 @@ export default function ChatMessage({ message }) {
         <p className="text-sm" style={{ color: C.text }}>{message.texto}</p>
         {message.citacoes?.length > 0 && (
           <div className="mt-3 space-y-2">
-            <p className="text-[11px] uppercase tracking-wide" style={{ color: C.mutedSoft }}>Fontes citadas</p>
+            <p className="text-[11px] uppercase tracking-wide" style={{ color: C.mutedSoft }}>Trechos recuperados do documento</p>
             {message.citacoes.map((c, i) => (
               <CitationCard key={i} {...c} />
             ))}

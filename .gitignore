@@ -1,37 +1,25 @@
-# Logs
-logs
-*.log
+# Node frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/.env
+backend/logs/
+backend/*.log
 
-# Segredos / configuração local (chaves de API nunca vão para o git)
-.env
-.env.*
-!.env.example
-
-# Python
-__pycache__/
-*.pyc
-.venv/
-
-# LibreOffice lock files (gerados ao converter os acordos)
-.~lock.*
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# Editor / OS
+.vscode/
+.idea/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+# Generated benchmark/test output; retain scripts and regenerate these locally.
+backend/benchmark.csv
+backend/resultados.csv
+backend/relatorio.md

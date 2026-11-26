@@ -39,6 +39,39 @@ test("valida entrada vazia e adapta resposta local com citações", async () => 
   }
 });
 
+test("adapta resultados SQL estruturados em dadosVivos", async () => {
+  const sqlResults = [
+    {
+      tool: "consultar_volume_operadora",
+      row_count: 2,
+      truncated: false,
+      rows: [
+        { operadora: "Lab Aurora", volume_chamadas: 450 },
+        { operadora: "Lab Cedro", volume_chamadas: 100 },
+      ],
+    },
+  ];
+  const restore = replaceGlobal("fetch", async () => ({
+    ok: true,
+    json: async () => ({
+      answer: "Lab Aurora: 450; Lab Cedro: 100.",
+      mode: "sql",
+      sources: [],
+      sql_results: sqlResults,
+    }),
+  }));
+  try {
+    assert.deepEqual(await askAgent("Volume por operadora entre 1 e 3 de janeiro de 2026?"), {
+      resposta: "Lab Aurora: 450; Lab Cedro: 100.",
+      intent: null,
+      citacoes: [],
+      dadosVivos: sqlResults,
+    });
+  } finally {
+    restore();
+  }
+});
+
 test("converte falha de conexão em orientação para iniciar a API", async () => {
   const restore = replaceGlobal("fetch", async () => { throw new TypeError("fetch failed"); });
   try {

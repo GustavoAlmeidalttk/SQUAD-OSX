@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: itxview_lab
+      POSTGRES_USER: itxview_admin
+      POSTGRES_PASSWORD: ${ITXVIEW_ADMIN_PASSWORD:?Defina ITXVIEW_ADMIN_PASSWORD no .env local}
+      ITXVIEW_READER_PASSWORD: ${ITXVIEW_READER_PASSWORD:?Defina ITXVIEW_READER_PASSWORD no .env local}
+    ports:
+      - "127.0.0.1:${ITXVIEW_PORT:-55432}:5432"
+    volumes:
+      - dados:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d:ro
+      - ./validacao:/validacao:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U itxview_admin -d itxview_lab"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  dados:

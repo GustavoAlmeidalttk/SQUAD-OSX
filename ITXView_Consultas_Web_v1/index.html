@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITXView | Consultas do laboratório</title>
+<style>
+:root{color-scheme:light;font:16px system-ui,sans-serif;color:#172d49;background:#eef4fc;--brand:#1d50a3;--line:#d6e2f2}
+*{box-sizing:border-box}body{margin:0}header{background:#102e58;color:white;padding:2.4rem max(1.3rem,calc((100% - 1120px)/2))}
+h1{margin:.15rem 0;font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.05em}header p{margin:.45rem 0 0;color:#c6dbfa}
+main{max-width:1160px;margin:auto;padding:1.4rem 1.25rem 3rem}
+section{background:white;border:1px solid var(--line);border-radius:16px;padding:1.15rem;margin-bottom:1rem}
+h2{margin:0 0 .7rem;font-size:1.15rem}form,.actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end}label{display:grid;gap:.32rem;font-weight:650}
+button,select,input{font:inherit;padding:.56rem .7rem;border:1px solid #a3b8d7;border-radius:8px;background:#fff;color:inherit}
+button{cursor:pointer;font-weight:650}button.primary{background:var(--brand);color:white;border-color:var(--brand)}
+button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+#periodo{display:flex;flex-wrap:wrap;gap:.65rem} [hidden]{display:none!important}
+.resultado{display:flex;justify-content:space-between;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:.75rem}
+.resultado h2,p#estado{margin:0}#estado{color:#405b7d}#estado.erro{color:#9b3021}
+.grade{overflow:auto;max-height:56vh}table{border-collapse:collapse;min-width:100%;font-size:.88rem}
+th,td{text-align:left;white-space:nowrap;padding:.48rem .7rem;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:#e2edfd}td.nulo{color:#53698a;font-style:italic}tr:nth-child(even){background:#f6f9ff}
+details{margin-top:.95rem}summary{cursor:pointer}pre{overflow:auto;padding:.8rem;background:#eef4fc;border-radius:8px;margin-bottom:0}
+</style>
+<header><h1>ITXView</h1><p>Consultas do laboratório · PostgreSQL · Dados fictícios</p></header>
+<main>
+<section aria-labelledby="consulta">
+<h2 id="consulta">Consultar o banco</h2>
+<form id="filtros">
+<label>Consulta<select id="modo" name="modo">
+<option value="objeto">Explorar tabela ou view</option>
+<option value="volume">Volume por operadora</option>
+<option value="ativos">Grupos de rota ativos</option>
+<option value="zero">Volume zero e ausência de registro</option>
+<option value="persistencia">Total de registros de tráfego</option>
+</select></label>
+<label id="escolha">Tabela ou view<select name="objeto">
+<option value="matriz_itx_stfc_dia">Tráfego diário · matriz_itx_stfc_dia</option>
+<option value="operadora">Operadoras · operadora</option>
+<option value="vw_rota">View de rotas · vw_rota</option>
+<option value="vw_grupo_rota">View de grupos ativos · vw_grupo_rota</option>
+<option value="vw_itxview_routes">Cadastro de rotas · vw_itxview_routes</option>
+<option value="vw_itxview_route_group">Cadastro de grupos · vw_itxview_route_group</option>
+</select></label>
+<div id="periodo" hidden>
+<label>Data inicial<input type="date" name="inicio" value="2026-01-01" required></label>
+<label>Data final<input type="date" name="fim" value="2026-01-03" required></label>
+</div>
+<button class="primary" id="executar" type="submit">Executar consulta</button>
+</form>
+</section>
+<section aria-labelledby="resultado">
+<div class="resultado"><h2 id="resultado">Resultado</h2>
+<div class="actions" id="navegacao" hidden>
+<button type="button" id="anterior">Anterior</button>
+<button type="button" id="proxima">Próxima</button>
+</div></div>
+<p id="estado" role="status">Selecione uma consulta para começar.</p>
+<div class="grade"><table aria-label="Linhas retornadas" id="tabela" hidden></table></div>
+<details id="detalhes" hidden><summary>Ver SQL executado</summary><pre id="sql"></pre></details>
+</section>
+</main>
+<script>
+const id = nome => document.getElementById(nome);
+const form = id('filtros'), modo = id('modo'), tabela = id('tabela'), estado = id('estado');
+let pagina = 1;
+let consulta;
+function atualizarCampos() {
+  id('escolha').hidden = modo.value !== 'objeto';
+  id('periodo').hidden = modo.value !== 'volume';
+  for (const campo of id('periodo').querySelectorAll('input')) campo.disabled = id('periodo').hidden;
+}
+function mostrar(linhas) {
+  tabela.replaceChildren();
+  tabela.hidden = linhas.length === 0;
+  if (tabela.hidden) return;
+  const colunas = Object.keys(linhas[0]);
+  const cabecalho = tabela.createTHead().insertRow();
+  for (const coluna of colunas) {
+    const th = document.createElement('th');
+    th.scope = 'col';
+    th.textContent = coluna;
+    cabecalho.append(th);
+  }
+  const corpo = tabela.createTBody();
+  for (const linha of linhas) {
+    const tr = corpo.insertRow();
+    for (const coluna of colunas) {
+      const td = tr.insertCell();
+      const valor = linha[coluna];
+      td.textContent = valor === null ? 'NULL' : valor;
+      if (valor === null) td.className = 'nulo';
+    }
+  }
+}
+async function executar() {
+  id('executar').disabled = true;
+  id('navegacao').hidden = true;
+  id('detalhes').hidden = true;
+  mostrar([]);
+  estado.className = '';
+  estado.textContent = 'Consultando o PostgreSQL…';
+  try {
+    consulta.set('pagina', pagina);
+    const resposta = await fetch('/api/consulta?' + consulta);
+    const dados = await resposta.json();
+    if (!resposta.ok) throw new Error(dados.erro);
+    mostrar(dados.linhas);
+    estado.textContent = dados.linhas.length === 0 ? 'Nenhum registro encontrado.' :
+      dados.linhas.length + ' registro(s) exibido(s)' +
+      (consulta.get('modo') === 'objeto' ? ' · página ' + pagina : '') + '.';
+    id('sql').textContent = dados.sql;
+    id('detalhes').hidden = false;
+    id('navegacao').hidden = consulta.get('modo') !== 'objeto' || (pagina === 1 && !dados.mais);
+    id('anterior').disabled = pagina === 1;
+    id('proxima').disabled = !dados.mais;
+  } catch (erro) {
+    estado.className = 'erro';
+    estado.textContent = erro.message;
+  } finally {
+    id('executar').disabled = false;
+  }
+}
+modo.addEventListener('change', atualizarCampos);
+form.addEventListener('submit', evento => {
+  evento.preventDefault();
+  consulta = new URLSearchParams(new FormData(form));
+  pagina = 1;
+  executar();
+});
+id('anterior').addEventListener('click', () => { pagina--; executar(); });
+id('proxima').addEventListener('click', () => { pagina++; executar(); });
+atualizarCampos();
+</script>
+</html>

@@ -1,8 +1,7 @@
 const REQUEST_TIMEOUT_MS = 180_000;
 
-/** Consulta o RAG local pelo proxy do Vite; o navegador nunca acessa o Ollama. */
+/** Consulta o backend local (RAG documental + catálogo SQL) pelo proxy do Vite; o navegador nunca acessa Ollama ou PostgreSQL diretamente. */
 export async function askAgent(pergunta, contexto = {}) {
-  // Mantém a assinatura compatível com o app; o RAG documental não consulta tools de rede.
   void contexto;
   if (!pergunta?.trim()) {
     return { resposta: "Digite uma pergunta para consultar os documentos.", intent: null, citacoes: [], dadosVivos: null };
@@ -34,11 +33,15 @@ export async function askAgent(pergunta, contexto = {}) {
       pdfUrl: source.pdfUrl,
     }));
 
+    const sqlResults = Array.isArray(data.sql_results) && data.sql_results.length > 0
+      ? data.sql_results
+      : null;
+
     return {
       resposta: data.answer || "O RAG local não retornou uma resposta.",
       intent: null,
       citacoes,
-      dadosVivos: null,
+      dadosVivos: sqlResults,
     };
   } catch (error) {
     if (error.name === "AbortError") {

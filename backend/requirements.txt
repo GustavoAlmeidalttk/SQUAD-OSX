@@ -5,3 +5,4 @@ httpx
 numpy
 pymupdf
 python-dotenv
+psycopg[binary]

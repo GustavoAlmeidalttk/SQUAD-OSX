@@ -23,3 +23,10 @@ Thumbs.db
 backend/benchmark.csv
 backend/resultados.csv
 backend/relatorio.md
+
+# Credenciais e dados locais do laboratório PostgreSQL
+ITXView_PostgreSQL_v1/.env
+ITXView_PostgreSQL_v1/.env.*
+!ITXView_PostgreSQL_v1/.env.example
+ITXView_PostgreSQL_v1/*.db
+ITXView_PostgreSQL_v1/*.sqlite*

@@ -4,11 +4,11 @@ import { C } from "../data/tokens";
 import ChatMessage from "./ChatMessage";
 
 export const QUICK_PROMPTS = [
+  { texto: "Qual foi o volume por operadora entre 1 e 3 de janeiro de 2026?", contexto: {} },
+  { texto: "Houve registro em LAB002 nos dias 2 e 3 de janeiro de 2026?", contexto: {} },
+  { texto: "Quais dos grupos de referência LAB001, LAB002 e LAB003 estão ativos?", contexto: {} },
   { texto: "Qual é a disponibilidade mínima mensal do PPI-01 Boreal?", contexto: {} },
   { texto: "Qual é o limite de ocupação vigente do PPI-05 Zéfiro?", contexto: {} },
-  { texto: "Qual é a disponibilidade mensal do PPI-03 Austral?", contexto: {} },
-  { texto: "Quais são as condições do acordo de trânsito IP do Upstream Planalto?", contexto: {} },
-  { texto: "Qual é o limite de ocupação do PPI-04 Zênite?", contexto: {} },
 ];
 
 // Painel do Assistente — replicado em todas as telas (ver App.jsx, que
@@ -26,7 +26,7 @@ export default function AssistantPanel({ mensagens, digitando, input, setInput, 
       className={`flex min-h-0 flex-col rounded-lg p-3 ${className}`}
       style={{ backgroundColor: C.panel, border: `1px solid ${C.border}` }}
     >
-      <p className="mb-2 text-sm font-semibold" style={{ color: C.text }}>Assistente documental local</p>
+      <p className="mb-2 text-sm font-semibold" style={{ color: C.text }}>Assistente local (RAG + SQL)</p>
 
       {mensagens.length === 0 && (
         <div className="mb-3">
@@ -48,7 +48,7 @@ export default function AssistantPanel({ mensagens, digitando, input, setInput, 
         {digitando && (
           <div className="flex justify-start">
             <div className="rounded-lg rounded-tl-sm px-3 py-2" style={{ backgroundColor: C.panel2, border: `1px solid ${C.border}` }}>
-              <span className="text-xs" style={{ color: C.mutedSoft }}>Consultando documentos e o modelo local… Isso pode levar alguns minutos.</span>
+              <span className="text-xs" style={{ color: C.mutedSoft }}>Consultando banco SQL, documentos e modelo local…</span>
             </div>
           </div>
         )}
@@ -57,7 +57,7 @@ export default function AssistantPanel({ mensagens, digitando, input, setInput, 
 
       <form onSubmit={onSubmit} className="mt-2 flex items-center gap-2">
         <input type="text" value={input} disabled={digitando} onChange={(e) => setInput(e.target.value)}
-          placeholder="Pergunte sobre interconexão, alertas, SLA ou regulação…"
+          placeholder="Pergunte sobre volume SQL, rotas ativas, SLA ou contratos…"
           className="flex-1 rounded-md px-3 py-2 text-xs outline-none"
           style={{ backgroundColor: C.panel2, border: `1px solid ${C.border}`, color: C.text }} />
         <button type="submit" disabled={digitando} aria-label="Enviar pergunta" className="flex items-center justify-center rounded-md p-2 disabled:cursor-wait disabled:opacity-50"
